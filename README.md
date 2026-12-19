@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2460-apply-operations-to-an-array](https://github.com/arsha2343/Leetcode-Qns/tree/master/2460-apply-operations-to-an-array) |
 | [2643-row-with-maximum-ones](https://github.com/arsha2343/Leetcode-Qns/tree/master/2643-row-with-maximum-ones) |
 | [2951-find-the-peaks](https://github.com/arsha2343/Leetcode-Qns/tree/master/2951-find-the-peaks) |
+| [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/arsha2343/Leetcode-Qns/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/arsha2343/Leetcode-Qns/tree/master/3471-find-the-largest-almost-missing-integer) |
 ## Hash Table
 |  |
