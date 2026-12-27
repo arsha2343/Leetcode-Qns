@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/arsha2343/Leetcode-Qns/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/arsha2343/Leetcode-Qns/tree/master/0735-asteroid-collision) |
 | [0804-unique-morse-code-words](https://github.com/arsha2343/Leetcode-Qns/tree/master/0804-unique-morse-code-words) |
+| [0832-flipping-an-image](https://github.com/arsha2343/Leetcode-Qns/tree/master/0832-flipping-an-image) |
 | [0860-lemonade-change](https://github.com/arsha2343/Leetcode-Qns/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/arsha2343/Leetcode-Qns/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/arsha2343/Leetcode-Qns/tree/master/0877-stone-game) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/arsha2343/Leetcode-Qns/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/arsha2343/Leetcode-Qns/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/arsha2343/Leetcode-Qns/tree/master/0240-search-a-2d-matrix-ii) |
+| [0832-flipping-an-image](https://github.com/arsha2343/Leetcode-Qns/tree/master/0832-flipping-an-image) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/arsha2343/Leetcode-Qns/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [1901-find-a-peak-element-ii](https://github.com/arsha2343/Leetcode-Qns/tree/master/1901-find-a-peak-element-ii) |
 | [2643-row-with-maximum-ones](https://github.com/arsha2343/Leetcode-Qns/tree/master/2643-row-with-maximum-ones) |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/arsha2343/Leetcode-Qns/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/arsha2343/Leetcode-Qns/tree/master/0455-assign-cookies) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/arsha2343/Leetcode-Qns/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0832-flipping-an-image](https://github.com/arsha2343/Leetcode-Qns/tree/master/0832-flipping-an-image) |
 | [0876-middle-of-the-linked-list](https://github.com/arsha2343/Leetcode-Qns/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/arsha2343/Leetcode-Qns/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/arsha2343/Leetcode-Qns/tree/master/0922-sort-array-by-parity-ii) |
@@ -244,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/arsha2343/Leetcode-Qns/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/arsha2343/Leetcode-Qns/tree/master/0059-spiral-matrix-ii) |
 | [0735-asteroid-collision](https://github.com/arsha2343/Leetcode-Qns/tree/master/0735-asteroid-collision) |
+| [0832-flipping-an-image](https://github.com/arsha2343/Leetcode-Qns/tree/master/0832-flipping-an-image) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/arsha2343/Leetcode-Qns/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/arsha2343/Leetcode-Qns/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2460-apply-operations-to-an-array](https://github.com/arsha2343/Leetcode-Qns/tree/master/2460-apply-operations-to-an-array) |
@@ -479,6 +483,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/arsha2343/Leetcode-Qns/tree/master/0191-number-of-1-bits) |
 | [0222-count-complete-tree-nodes](https://github.com/arsha2343/Leetcode-Qns/tree/master/0222-count-complete-tree-nodes) |
 | [0260-single-number-iii](https://github.com/arsha2343/Leetcode-Qns/tree/master/0260-single-number-iii) |
+| [0832-flipping-an-image](https://github.com/arsha2343/Leetcode-Qns/tree/master/0832-flipping-an-image) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/arsha2343/Leetcode-Qns/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Algorithm X
 |  |
