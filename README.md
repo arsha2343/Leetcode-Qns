@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0697-degree-of-an-array](https://github.com/arsha2343/Leetcode-Qns/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/arsha2343/Leetcode-Qns/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/arsha2343/Leetcode-Qns/tree/master/0735-asteroid-collision) |
+| [0804-unique-morse-code-words](https://github.com/arsha2343/Leetcode-Qns/tree/master/0804-unique-morse-code-words) |
 | [0860-lemonade-change](https://github.com/arsha2343/Leetcode-Qns/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/arsha2343/Leetcode-Qns/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/arsha2343/Leetcode-Qns/tree/master/0877-stone-game) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/arsha2343/Leetcode-Qns/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0697-degree-of-an-array](https://github.com/arsha2343/Leetcode-Qns/tree/master/0697-degree-of-an-array) |
 | [0771-jewels-and-stones](https://github.com/arsha2343/Leetcode-Qns/tree/master/0771-jewels-and-stones) |
+| [0804-unique-morse-code-words](https://github.com/arsha2343/Leetcode-Qns/tree/master/0804-unique-morse-code-words) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/arsha2343/Leetcode-Qns/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0904-fruit-into-baskets](https://github.com/arsha2343/Leetcode-Qns/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/arsha2343/Leetcode-Qns/tree/master/0930-binary-subarrays-with-sum) |
@@ -357,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/arsha2343/Leetcode-Qns/tree/master/0451-sort-characters-by-frequency) |
 | [0678-valid-parenthesis-string](https://github.com/arsha2343/Leetcode-Qns/tree/master/0678-valid-parenthesis-string) |
 | [0771-jewels-and-stones](https://github.com/arsha2343/Leetcode-Qns/tree/master/0771-jewels-and-stones) |
+| [0804-unique-morse-code-words](https://github.com/arsha2343/Leetcode-Qns/tree/master/0804-unique-morse-code-words) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/arsha2343/Leetcode-Qns/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1446-consecutive-characters](https://github.com/arsha2343/Leetcode-Qns/tree/master/1446-consecutive-characters) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/arsha2343/Leetcode-Qns/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
